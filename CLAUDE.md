@@ -4,7 +4,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## Repository Overview
 
-This is a **Claude Code Plugin Marketplace** containing plugins by xthezealot. The marketplace is registered via `/plugin marketplace add xthezealot/claude-plugins` and individual plugins are installed with `/plugin install {name}@thezealot-plugins`.
+This is a **Claude Code Plugin Marketplace** containing plugins by AHC. The marketplace is registered via `/plugin marketplace add 0xAHC/claude-plugins` and individual plugins are installed with `/plugin install {name}@0xahc-plugins`.
 
 Four plugins exist: **bun** (package manager migration), **himalaya** (email via CLI), **humanizer** (AI writing pattern removal), and **youtube** (transcript fetching).
 

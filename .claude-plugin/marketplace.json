@@ -1,10 +1,10 @@
 {
   "name": "0xahc-plugins",
   "owner": {
-    "name": "The Zealot"
+    "name": "AHC"
   },
   "metadata": {
-    "description": "Claude Code plugins by The Zealot",
+    "description": "Claude Code plugins by AHC",
     "version": "1.0.0"
   },
   "plugins": [
@@ -14,7 +14,7 @@
       "description": "Migrate JavaScript projects from npm/pnpm/yarn to Bun as package manager",
       "version": "1.0.0",
       "author": {
-        "name": "The Zealot"
+        "name": "AHC"
       }
     },
     {
@@ -23,7 +23,7 @@
       "description": "Fetch YouTube video transcripts for analysis and summarization",
       "version": "1.0.1",
       "author": {
-        "name": "The Zealot"
+        "name": "AHC"
       }
     },
     {
@@ -32,7 +32,7 @@
       "description": "Email management skill using the himalaya CLI",
       "version": "1.0.0",
       "author": {
-        "name": "The Zealot"
+        "name": "AHC"
       }
     },
     {
@@ -41,7 +41,7 @@
       "description": "Remove signs of AI-generated writing from text",
       "version": "1.0.0",
       "author": {
-        "name": "The Zealot"
+        "name": "AHC"
       }
     }
   ]
